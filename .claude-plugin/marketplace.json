@@ -1,0 +1,18 @@
+{
+  "name": "hana-axile",
+  "owner": { "name": "하나캐피탈 AX추진TFT" },
+  "description": "AXile Crew 교육용 Claude 플러그인",
+  "plugins": [
+    {
+      "name": "hana-daily-kit",
+      "displayName": "팀 데일리 키트",
+      "description": "부서 데일리 뉴스 사이트(GitHub Pages)와 평일 08:00 카카오톡 배포를 Claude로 만들고 운영하는 키트",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/ingstats/daily-template.git",
+        "path": "kit",
+        "ref": "main"
+      }
+    }
+  ]
+}
