@@ -1,6 +1,8 @@
 {
   "name": "hana-axile",
-  "owner": { "name": "하나캐피탈 AX추진TFT" },
+  "owner": {
+    "name": "하나캐피탈 AX추진TFT"
+  },
   "description": "AXile Crew 교육용 Claude 플러그인",
   "plugins": [
     {
@@ -11,8 +13,10 @@
         "source": "git-subdir",
         "url": "https://github.com/ingstats/daily-template.git",
         "path": "kit",
-        "ref": "main"
-      }
+        "ref": "main",
+        "sha": "6b5c5221469ff1ac312e4ce54519c6563adac603"
+      },
+      "version": "1.0.0"
     }
   ]
 }

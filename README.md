@@ -5,4 +5,6 @@ AXile Crew 교육용 Claude 조직 플러그인 등록 저장소입니다. 하�
 - `.claude-plugin/marketplace.json`이 플러그인 **hana-daily-kit**(팀 데일리 키트)를 등록합니다.
 - 플러그인 원본은 공개 템플릿 저장소 https://github.com/ingstats/daily-template 의 `kit/` 폴더입니다(git-subdir). 이 저장소에는 등록 파일만 둡니다.
 - Claude 조직 설정 › Plugins & skills › Add › Sync from GitHub로 이 저장소를 등록합니다(조직 동기화는 비공개 저장소만 받음).
-- 키트를 고친 뒤에는 조직 설정 › Plugins & skills › Marketplaces › hana-axile › **Re-sync**를 누릅니다.
+- **배포 방법**: `source.sha`에 daily-template의 배포할 커밋(40자)을 적어 이 저장소에 푸시하면 조직 동기화가 자동으로 돕니다.
+  daily-template에 푸시만 해서는 교육생 플러그인이 바뀌지 않습니다.
+- 현재 배포: 키트 v1.0.0 = daily-template 6b5c522
