@@ -8,15 +8,15 @@
     {
       "name": "hana-daily-kit",
       "displayName": "팀 데일리 키트",
-      "description": "부서 데일리 뉴스 사이트(GitHub Pages)와 평일 08:00 카카오톡 배포를 Claude로 만들고 운영하는 키트",
+      "description": "하나캐피탈 부서 데일리 뉴스 사이트를 만들고 텔레그램 채널로 배포하는 교육용 키트 — /daily-start",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/ingstats/daily-template.git",
         "path": "kit",
         "ref": "main",
-        "sha": "6b5c5221469ff1ac312e4ce54519c6563adac603"
+        "sha": "bf6e18a76096179b5ec25886d262a6a8673a6db3"
       },
-      "version": "1.0.0"
+      "version": "1.1.0"
     }
   ]
 }

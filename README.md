@@ -7,4 +7,4 @@ AXile Crew 교육용 Claude 조직 플러그인 등록 저장소입니다. 하�
 - Claude 조직 설정 › Plugins & skills › Add › Sync from GitHub로 이 저장소를 등록합니다(조직 동기화는 비공개 저장소만 받음).
 - **배포 방법**: `source.sha`에 daily-template의 배포할 커밋(40자)을 적어 이 저장소에 푸시하면 조직 동기화가 자동으로 돕니다.
   daily-template에 푸시만 해서는 교육생 플러그인이 바뀌지 않습니다.
-- 현재 배포: 키트 v1.0.0 = daily-template 6b5c522
+- 현재 배포: 키트 v1.1.0 = daily-template bf6e18a (텔레그램 배포, 지표 기본 9종, 받는 시각 선택)
