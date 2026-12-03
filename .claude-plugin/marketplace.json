@@ -14,9 +14,9 @@
         "url": "https://github.com/ingstats/daily-template.git",
         "path": "kit",
         "ref": "main",
-        "sha": "fcae3c1886959eb158f6a3f736fd0e9230787631"
+        "sha": "80386eb6e7cf47dcdc545b85e03398007a3792c7"
       },
-      "version": "1.2.3"
+      "version": "1.2.4"
     }
   ]
 }
