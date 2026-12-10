@@ -8,15 +8,15 @@
     {
       "name": "hana-daily-kit",
       "displayName": "팀 데일리 키트",
-      "description": "하나캐피탈 부서 데일리 뉴스 사이트를 만들고 텔레그램 채널로 배포하는 교육용 키트 — /daily-start, 정기모임 설문 — /survey",
+      "description": "하나캐피탈 부서 데일리 뉴스 사이트를 만들고 텔레그램 채널로 배포하는 교육용 키트 — /daily-start, 12/8 정기모임 설문 — /survey_1st_1208",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/ingstats/daily-template.git",
         "path": "kit",
         "ref": "main",
-        "sha": "e412ba0ab1b2c4423b65cbcb5f8f674af451aa07"
+        "sha": "9c1f1dfa05b60ff47c835bfedcadeebd4ea7cf39"
       },
-      "version": "1.6.2"
+      "version": "1.6.3"
     }
   ]
 }
